@@ -32,7 +32,7 @@
     "globals": "^17.13.0",
     "gray-matter": "^4.0.3",
     "harmonyos-sans-sc-webfont-splitted": "^1.1.0",
-    "katex": "^0.19.0",
+    "katex": "^0.19.2",
     "oxlint": "^1.95.0",
     "prettier": "^3.9.10",
     "rehype-katex": "^7.0.1",
